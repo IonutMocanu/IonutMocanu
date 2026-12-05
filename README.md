@@ -1,11 +1,11 @@
 ```python
 def about_me():
     name = "Mocanu Andrei Ionuț";
-    role = "XR Developer & Technical Artist @ ICI București";
+    role = "Software Engineer @ ForceLift";
     location = "Bucharest, Romania";
     bachelors = "UNSTPB, Industrial Engineering and Robotics (2022-2026)";
     masters = "University of Bucharest, NLP";
-    focus = ["Digital Twin", "LLM", "XR"];
+    focus = ["LLM", "XR", "Robotics"];
 ```
 
 #### Languages, Technologies and Tools:
