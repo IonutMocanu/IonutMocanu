@@ -1,7 +1,7 @@
 ```python
 def about_me():
     name = "Mocanu Andrei Ionuț";
-    role = "Software Engineer @ ForceLift";
+    role = "Robotics Software Engineer @ ForceLift";
     location = "Bucharest, Romania";
     bachelors = "UNSTPB, Industrial Engineering and Robotics (2022-2026)";
     masters = "University of Bucharest, NLP";
